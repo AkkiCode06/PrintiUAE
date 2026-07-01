@@ -7,13 +7,13 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		6D5F2C682FE469FA007FA2D2 /* Ledgy.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Ledgy.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D5F2C682FE469FA007FA2D2 /* PrintiUAE.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PrintiUAE.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		6D5F2C6A2FE469FA007FA2D2 /* Ledgy */ = {
+		6D5F2C6A2FE469FA007FA2D2 /* PrintiUAE */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			path = Ledgy;
+			path = PrintiUAE;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -32,7 +32,7 @@
 		6D5F2C5F2FE469FA007FA2D2 = {
 			isa = PBXGroup;
 			children = (
-				6D5F2C6A2FE469FA007FA2D2 /* Ledgy */,
+				6D5F2C6A2FE469FA007FA2D2 /* PrintiUAE */,
 				6D5F2C692FE469FA007FA2D2 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +40,7 @@
 		6D5F2C692FE469FA007FA2D2 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				6D5F2C682FE469FA007FA2D2 /* Ledgy.app */,
+				6D5F2C682FE469FA007FA2D2 /* PrintiUAE.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,9 +48,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		6D5F2C672FE469FA007FA2D2 /* Ledgy */ = {
+		6D5F2C672FE469FA007FA2D2 /* PrintiUAE */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 6D5F2C752FE469FD007FA2D2 /* Build configuration list for PBXNativeTarget "Ledgy" */;
+			buildConfigurationList = 6D5F2C752FE469FD007FA2D2 /* Build configuration list for PBXNativeTarget "PrintiUAE" */;
 			buildPhases = (
 				6D5F2C642FE469FA007FA2D2 /* Sources */,
 				6D5F2C652FE469FA007FA2D2 /* Frameworks */,
@@ -61,13 +61,13 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				6D5F2C6A2FE469FA007FA2D2 /* Ledgy */,
+				6D5F2C6A2FE469FA007FA2D2 /* PrintiUAE */,
 			);
-			name = Ledgy;
+			name = PrintiUAE;
 			packageProductDependencies = (
 			);
-			productName = Ledgy;
-			productReference = 6D5F2C682FE469FA007FA2D2 /* Ledgy.app */;
+			productName = PrintiUAE;
+			productReference = 6D5F2C682FE469FA007FA2D2 /* PrintiUAE.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -85,7 +85,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 6D5F2C632FE469FA007FA2D2 /* Build configuration list for PBXProject "Ledgy" */;
+			buildConfigurationList = 6D5F2C632FE469FA007FA2D2 /* Build configuration list for PBXProject "PrintiUAE" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -99,7 +99,7 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				6D5F2C672FE469FA007FA2D2 /* Ledgy */,
+				6D5F2C672FE469FA007FA2D2 /* PrintiUAE */,
 			);
 		};
 /* End PBXProject section */
@@ -256,6 +256,7 @@
 				DEVELOPMENT_TEAM = A3894QN8LP;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "PrintiUAE needs camera access to scan your receipts.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -266,7 +267,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Akki.Ledgy;
+				PRODUCT_BUNDLE_IDENTIFIER = Akki.PrintiUAE;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -288,6 +289,7 @@
 				DEVELOPMENT_TEAM = A3894QN8LP;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "PrintiUAE needs camera access to scan your receipts.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -298,7 +300,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = Akki.Ledgy;
+				PRODUCT_BUNDLE_IDENTIFIER = Akki.PrintiUAE;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -313,7 +315,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		6D5F2C632FE469FA007FA2D2 /* Build configuration list for PBXProject "Ledgy" */ = {
+		6D5F2C632FE469FA007FA2D2 /* Build configuration list for PBXProject "PrintiUAE" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6D5F2C732FE469FD007FA2D2 /* Debug */,
@@ -322,7 +324,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		6D5F2C752FE469FD007FA2D2 /* Build configuration list for PBXNativeTarget "Ledgy" */ = {
+		6D5F2C752FE469FD007FA2D2 /* Build configuration list for PBXNativeTarget "PrintiUAE" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				6D5F2C762FE469FD007FA2D2 /* Debug */,
